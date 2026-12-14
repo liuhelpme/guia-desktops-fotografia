@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-14",
+  "catalog": {
+    "profiles": 22,
+    "originalProfilesPreserved": 18,
+    "proposals2026": 4,
+    "products": 89,
+    "distinctOfferUrls": 125
+  },
+  "coverage": {
+    "checkedIndividually": 8,
+    "notChecked": 117,
+    "coverageNote": "Somente 8 das 125 URLs de ofertas do catálogo foram abertas individualmente nesta revisão. Duas URLs adicionais de componentes citadas diretamente em perfis foram consultadas, mas não integram a contagem das ofertas cadastradas. Não declarar auditoria completa."
+  },
+  "method": "Abertura individual das URLs; registrar página, SKU, preço/PIX exibido e evidência de disponibilidade separadamente. Preço na página não comprova estoque; redirecionamento ou erro da ferramenta não significa esgotado. Sem scraping não autorizado.",
+  "checks": [
+    {
+      "productId": "cpu-amd-r5-9600x",
+      "store": "TerabyteShop",
+      "url": "https://www.terabyteshop.com.br/produto/30040/processador-amd-ryzen-5-9600x-39ghz-54ghz-turbo-6-cores-12-threads-am5-sem-cooler-100-100001405wof",
+      "page": "accessible",
+      "sku": "100-100001405WOF",
+      "displayedPriceBRL": 2352.5,
+      "payment": "preço à vista exibido; trecho não confirma PIX",
+      "availability": "unavailable",
+      "evidence": "Página identifica produto novo, vendido pela TerabyteShop, SKU correto e informa 'Produto Indisponível'. Preço exibido não é oferta comprável.",
+      "decision": "Não usar no total nem classificar como vendável."
+    },
+    {
+      "productId": "ram-teamgroup-vulcan-eco-ddr5-32gb",
+      "store": "Pichau",
+      "url": "https://www.pichau.com.br/memoria-team-group-t-force-vulcan-eco-32gb-2x16gb-ddr5-6000mhz-c38-prata-flesd532g6000hc38adc01",
+      "page": "accessible",
+      "sku": "FLESD532G6000HC38ADC01",
+      "displayedPriceBRL": 819.99,
+      "payment": "PIX",
+      "availability": "not_confirmed",
+      "specs": "32 GB (2x16 GB), DDR5-6000, CL38, XMP 3.0/AMD EXPO",
+      "decision": "Preço anunciado observado; não elevar a oferta a estoque confirmado."
+    },
+    {
+      "productId": "ssd-wd-black-sn770-1tb",
+      "store": "Pichau",
+      "url": "https://www.pichau.com.br/ssd-wd-black-sn770-1tb-m-2-2280-pcie-nvme-leitura-5150-mb-s-gravacao-4900-mb-s-wds100t3x0e",
+      "page": "accessible",
+      "sku": "WDS100T3X0E",
+      "displayedPriceBRL": 639.99,
+      "payment": "PIX",
+      "availability": "not_confirmed",
+      "specs": "1 TB, M.2 2280, PCIe Gen4 x4, leitura 5150 MB/s, gravação 4900 MB/s",
+      "decision": "Preço anunciado observado; estoque não demonstrado."
+    },
+    {
+      "productId": "psu-corsair-cx650",
+      "store": "Pichau",
+      "url": "https://www.pichau.com.br/fonte-corsair-cx650-650w-80-plus-bronze-preto-cp-9020278-br",
+      "page": "accessible",
+      "sku": "CP-9020278-BR",
+      "displayedPriceBRL": 339.99,
+      "payment": "PIX",
+      "availability": "not_confirmed",
+      "specs": "650 W, 80 Plus Bronze, 2 conectores PCIe 6+2",
+      "decision": "Preço anunciado observado; validar conectores e potência para GPU específica e confirmar estoque/CEP."
+    },
+    {
+      "productId": "cooler-deepcool-ak400",
+      "store": "Pichau",
+      "url": "https://www.pichau.com.br/cooler-para-processador-deepcool-ak400-120mm-r-ak400-bknnmn-g-1",
+      "page": "accessible",
+      "sku": "R-AK400-BKNNMN-G-1",
+      "displayedPriceBRL": 189.99,
+      "payment": "PIX",
+      "availability": "not_confirmed",
+      "specs": "Compatível AM5/AM4 e LGA1700; altura 155 mm; quatro heatpipes",
+      "decision": "Preço anunciado observado; confirmar espaço no gabinete e estoque."
+    },
+    {
+      "productId": "gpu-gigabyte-rtx-5060-ti-16",
+      "store": "Pichau",
+      "url": "https://www.pichau.com.br/placa-de-video-gigabyte-geforce-rtx-5060-ti-windforce-16gb-gddr7-128-bit-gv-n506twf2-16gd",
+      "page": "accessible",
+      "sku": "GV-N506TWF2-16GD",
+      "displayedPriceBRL": 3799.99,
+      "payment": "PIX",
+      "availability": "not_confirmed",
+      "specs": "RTX 5060 Ti, 16 GB GDDR7, 128 bits, PCIe 5.0, conector 8 pinos, 208 x 120 x 40 mm",
+      "decision": "Candidato técnico para perfil avançado; preço observado não prova estoque. Conferir fonte, comprimento e conectores."
+    },
+    {
+      "productId": "case-montech-hs01-pro-5fans",
+      "store": "TerabyteShop",
+      "url": "https://www.terabyteshop.com.br/produto/37129/gabinete-gamer-montech-hs01-pro-argb-mid-tower-atx-sem-fonte-com-5-fans-preto",
+      "page": "accessible",
+      "sku": "HS01 PRO (B)",
+      "displayedPriceBRL": 764.99,
+      "payment": "não aplicável; produto indisponível",
+      "availability": "unavailable",
+      "decision": "Não usar no orçamento vendável. Página mostra produto indisponível."
+    },
+    {
+      "productId": "mb-msi-pro-b650m-p",
+      "store": "KaBuM!",
+      "url": "https://www.kabum.com.br/produto/524346/placa-mae-msi-pro-b650m-p-amd-am5-m-atx-ddr5-pro-b650m-p",
+      "page": "not_accessible_by_research_tool",
+      "sku": "PRO B650M-P (URL)",
+      "displayedPriceBRL": null,
+      "payment": null,
+      "availability": "not_confirmed",
+      "decision": "Erro de acesso da ferramenta; não concluir bloqueio anti-bot, esgotamento ou ausência do produto."
+    }
+  ],
+  "supplementaryProfileUrls": [
+    {
+      "store": "Pichau",
+      "url": "https://www.pichau.com.br/processador-amd-ryzen-5-9600x-6-core-12-threads-3-9ghz-5-4ghz-turbo-cache-38mb-am5-100-100001405wof",
+      "page": "accessible",
+      "sku": "100-100001405WOF",
+      "displayedPriceBRL": 2499.99,
+      "payment": "PIX",
+      "availability": "conflicting",
+      "evidence": "Página individual exibe preço e SKU; montagem pública da própria Pichau que usa esse processador informa 'Produto fora de estoque'. Tratar como disponibilidade contraditória e não comprável até resolver."
+    },
+    {
+      "store": "Pichau",
+      "url": "https://www.pichau.com.br/placa-mae-msi-pro-b650m-p-ddr5-socket-amd-am5-m-atx-chipset-amd-b650-pro-b650m-p",
+      "page": "not_accessible_by_research_tool",
+      "sku": "MSI PRO B650M-P",
+      "displayedPriceBRL": null,
+      "payment": null,
+      "availability": "not_confirmed",
+      "decision": "Link do perfil não abriu na ferramenta; BIOS para Ryzen 9000 precisa ser confirmada com fabricante/loja."
+    }
+  ],
+  "pricePolicy": "Nenhum total de perfil recalculado. O valor de R$ 1.199,99 do Ryzen 5 9600X ainda presente em referências de 17/11 não deve ser tratado como oferta atual: a página Terabyte consultada hoje está indisponível e a página Pichau tem preço exibido, mas disponibilidade conflitante. Não publicar subtotal parcial; montagem de R$ 250 continua sendo apenas referência e frete/licenças permanecem excluídos.",
+  "unverifiedSources": [
+    "KaBuM! (demais anúncios)",
+    "Pichau (demais anúncios)",
+    "TerabyteShop (demais anúncios)",
+    "SeuHardware",
+    "MEUPC.NET",
+    "TecnoArt Hardware",
+    "Gigantec",
+    "Oficina dos Bits",
+    "Magalu",
+    "Mercado Livre",
+    "Amazon Brasil",
+    "WAZ",
+    "Google Shopping"
+  ],
+  "decisions": [
+    "Preservar os 22 perfis e o histórico.",
+    "Não atualizar preços de perfis nem orcamentos-completos.csv.",
+    "Não adicionar perfil novo: não há orçamento completo e verificável de todas as peças.",
+    "Não publicar alteração de aplicação sem QA funcional e responsivo."
+  ]
+}
