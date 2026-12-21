@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "reviewDate": "2026-12-21",
+  "totalDistinctUrlsInCatalog": 141,
+  "checkedIndividuallyThisReview": 5,
+  "notCheckedThisReview": 136,
+  "scope": "Cinco URLs individuais de anúncios consultadas nesta execução. Não é auditoria integral do catálogo; não houve confirmação de estoque por CEP/carrinho.",
+  "entries": [
+    {
+      "url": "https://www.pichau.com.br/processador-amd-ryzen-5-9600x-6-core-12-threads-3-9ghz-5-4ghz-turbo-cache-38mb-am5-100-100001405wof",
+      "store": "Pichau",
+      "sku": "100-100001405WOF",
+      "status": "pagina-indexada",
+      "priceBRL": 1499.99,
+      "condition": "PIX, conforme anúncio",
+      "stock": "não confirmado",
+      "notes": "Preço anunciado; requer confirmação no carrinho e CEP.",
+      "source": "https://www.pichau.com.br/processador-amd-ryzen-5-9600x-6-core-12-threads-3-9ghz-5-4ghz-turbo-cache-38mb-am5-100-100001405wof"
+    },
+    {
+      "url": "https://www.kabum.com.br/produto/609956/processador-amd-ryzen-5-9600x-3-9-ghz-5-4-ghz-max-turbo-cache-38mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001405wof",
+      "store": "KaBuM",
+      "sku": "100-100001405WOF",
+      "status": "pagina-indexada-vendido-e-entregue-pela-loja",
+      "priceBRL": 2544.32,
+      "condition": "15% PIX indicado na página",
+      "stock": "não confirmado por CEP/carrinho",
+      "notes": "Diverge significativamente da Pichau. A página identifica vídeo integrado no 9600X; não classificar esta CPU como sem iGPU.",
+      "source": "https://www.kabum.com.br/produto/609956/processador-amd-ryzen-5-9600x-3-9-ghz-5-4-ghz-max-turbo-cache-38mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001405wof"
+    },
+    {
+      "url": "https://www.pichau.com.br/placa-de-video-gigabyte-geforce-rtx-5060-ti-windforce-16gb-gddr7-128-bit-gv-n506twf2-16gd",
+      "store": "Pichau",
+      "sku": "GV-N506TWF2-16GD",
+      "status": "pagina-indexada",
+      "priceBRL": 3799.99,
+      "condition": "PIX, conforme anúncio",
+      "stock": "não confirmado",
+      "notes": "RTX 5060 Ti 16 GB GDDR7; conferir comprimento, conectores e recomendação de fonte da variante exata.",
+      "source": "https://www.pichau.com.br/placa-de-video-gigabyte-geforce-rtx-5060-ti-windforce-16gb-gddr7-128-bit-gv-n506twf2-16gd"
+    },
+    {
+      "url": "https://www.pichau.com.br/memoria-team-group-t-force-vulcan-eco-32gb-2x16gb-ddr5-6000mhz-c38-prata-flesd532g6000hc38adc01",
+      "store": "Pichau",
+      "sku": "FLESD532G6000HC38ADC01",
+      "status": "pagina-indexada",
+      "priceBRL": 819.99,
+      "condition": "PIX, conforme anúncio",
+      "stock": "não confirmado",
+      "notes": "Kit 32 GB (2x16), DDR5-6000 CL38; verificar QVL, EXPO e BIOS da placa-mãe.",
+      "source": "https://www.pichau.com.br/memoria-team-group-t-force-vulcan-eco-32gb-2x16gb-ddr5-6000mhz-c38-prata-flesd532g6000hc38adc01"
+    },
+    {
+      "url": "https://www.pichau.com.br/ssd-wd-black-sn770-1tb-m-2-2280-pcie-nvme-leitura-5150-mb-s-gravacao-4900-mb-s-wds100t3x0e",
+      "store": "Pichau",
+      "sku": "WDS100T3X0E",
+      "status": "pagina-indexada",
+      "priceBRL": 639.99,
+      "condition": "PIX, conforme anúncio",
+      "stock": "não confirmado",
+      "notes": "SSD NVMe PCIe Gen4 M.2 2280, 1 TB; confirmar revisão e condições no anúncio.",
+      "source": "https://www.pichau.com.br/ssd-wd-black-sn770-1tb-m-2-2280-pcie-nvme-leitura-5150-mb-s-gravacao-4900-mb-s-wds100t3x0e"
+    }
+  ],
+  "cautions": [
+    "Preço em página pública não comprova estoque.",
+    "Preço Pix não inclui necessariamente frete/seguro e pode depender de login/cupom/CEP.",
+    "Não recalcular orçamentos completos com amostra parcial.",
+    "Não usar o preço do 9600X como preço consolidado até resolver a divergência entre lojas."
+  ]
+}
