@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "date": "2026-12-28",
+  "repository": "liuhelpme/guia-desktops-fotografia",
+  "scope": {
+    "catalogProfiles": 22,
+    "catalogProducts": 89,
+    "offerRecords": 141,
+    "distinctOfferUrlsInCurrentProducts": 125,
+    "priorMetaLinkAudit": "2026-11-17: 27/140 historical URLs; not reconciled with current 125 offer URLs",
+    "checkedIndividualThisRun": 9,
+    "coverage": "amostra; não é auditoria integral"
+  },
+  "method": "Consulta pública por pesquisa e abertura individual de páginas. Preço anunciado não comprova estoque; estoque exige estado explícito da página ou checkout. Comparadores e páginas de montagem são pistas, não ofertas individuais.",
+  "findings": [
+    {
+      "url": "https://www.pichau.com.br/monte-seu-pc/126e7971-4785-4be3-a463-96bd4f2122f5",
+      "status": "acessível; página de montagem, não página individual de produto",
+      "sku": "AMD 100-100001405WOF",
+      "pricePixBRL": 1499.99,
+      "stock": "não confirmado; não usar como oferta individual sem link de SKU",
+      "observed": "2026-12-28",
+      "notes": "Montagem pública exibe Ryzen 5 9600X a R$1.499,99 PIX; RAM mostrada no conjunto é 2x16GB DDR5-6000, mas um item da composição apresenta inconsistência de preço no trecho indexado."
+    },
+    {
+      "url": "https://www.kabum.com.br/produto/609956/processador-amd-ryzen-5-9600x-3-9-ghz-5-4-ghz-max-turbo-cache-38mb-6-nucleos-12-threads-am5-com-video-integrado-100-100001405wof",
+      "status": "resultado específico encontrado; abertura direta bloqueada pela ferramenta",
+      "sku": "100-100001405WOF",
+      "pricePixBRL": 2544.32,
+      "stock": "página indexada mostra comprar; não validado no checkout",
+      "seller": "KaBuM!",
+      "observed": "2026-12-28",
+      "notes": "Preço diverge fortemente do configurador Pichau; não misturar até validar anúncio e carrinho."
+    },
+    {
+      "url": "https://www.terabyteshop.com.br/produto/30040/processador-amd-ryzen-5-9600x-39ghz-54ghz-turbo-6-cores-12-threads-am5-sem-cooler-100-100001405wof",
+      "status": "página específica indexada; indisponível",
+      "sku": "100-100001405WOF",
+      "priceBRL": 2352.5,
+      "stock": "explicitamente indisponível",
+      "seller": "TerabyteShop",
+      "observed": "2026-12-28"
+    },
+    {
+      "url": "https://www.pichau.com.br/placa-de-video-inno3d-geforce-rtx-5060-ti-twin-x2-16gb-gddr7-128-bit-n506t2-16d7-191073n-nac",
+      "status": "página específica acessível",
+      "sku": "N506T2-16D7-191073N-NAC",
+      "pricePixBRL": 3399.99,
+      "stock": "não confirmado; página não declarou quantidade",
+      "seller": "Pichau",
+      "observed": "2026-12-28",
+      "notes": "16GB GDDR7; alternativa com preço anunciado inferior aos anúncios anteriores da RTX 5060 Ti 16GB."
+    },
+    {
+      "url": "https://www.pichau.com.br/placa-de-video-gigabyte-geforce-rtx-5060-ti-windforce-oc-16gb-gddr7-128-bit-gv-n506twf2oc-16gd",
+      "status": "página específica acessível",
+      "sku": "GV-N506TWF2OC-16GD",
+      "pricePixBRL": 3469.99,
+      "stock": "não confirmado",
+      "seller": "Pichau",
+      "observed": "2026-12-28"
+    },
+    {
+      "url": "https://www.pichau.com.br/memoria-team-group-t-force-vulcan-eco-32gb-2x16gb-ddr5-6000mhz-c38-prata-flesd532g6000hc38adc01",
+      "status": "página específica acessível",
+      "sku": "FLESD532G6000HC38ADC01",
+      "pricePixBRL": 819.99,
+      "stock": "não confirmado",
+      "seller": "Pichau",
+      "observed": "2026-12-28",
+      "notes": "Kit 32GB 2x16GB DDR5-6000 CL38; conferir QVL/EXPO da placa-mãe."
+    },
+    {
+      "url": "https://www.pichau.com.br/fonte-corsair-cx650-650w-80-plus-bronze-preto-cp-9020278-br",
+      "status": "página específica acessível; disponibilidade declarada",
+      "sku": "CP-9020278-BR",
+      "pricePixBRL": 359.99,
+      "stock": "página declara Produto Disponível e 289 disponíveis",
+      "seller": "Pichau",
+      "observed": "2026-12-28",
+      "notes": "650W, 80 Plus Bronze, conectores PCIe 6+2; validar adequação ao modelo exato da GPU."
+    },
+    {
+      "url": "https://www.pichau.com.br/cooler-para-processador-deepcool-ak400-120mm-r-ak400-bknnmn-g-1",
+      "status": "página específica acessível",
+      "sku": "R-AK400-BKNNMN-G-1",
+      "pricePixBRL": 189.99,
+      "stock": "não confirmado",
+      "seller": "Pichau",
+      "observed": "2026-12-28",
+      "notes": "AM4/AM5/LGA1700; altura 155mm. Confirmar limite do gabinete e dissipação para CPU escolhida."
+    },
+    {
+      "url": "https://www.curitibatech.com.br/produtos/ssd-western-digital-black-sn770-1tb-m-2-nvme-leitura-5150mb-s-gravacao-4900mb-s-wds100t3x0e-00b3n0/?entry_category_id=18083777&entry_path=category",
+      "status": "página específica acessível; carrinho informa sem estoque",
+      "sku": "WDS100T3X0E-00B3N0",
+      "pricePixBRL": 632.72,
+      "priceRegularBRL": 719,
+      "stock": "carrinho/página informa não haver mais estoque",
+      "seller": "CuritibaTech",
+      "observed": "2026-12-28",
+      "notes": "Não considerar vendável apesar do preço anunciado."
+    }
+  ],
+  "specCorrections": [
+    {
+      "item": "Ryzen 5 9600X",
+      "correction": "Possui AMD Radeon Graphics integrada (2 núcleos gráficos); não exige GPU dedicada para vídeo básico.",
+      "source": "https://www.amd.com/pt/products/processors/desktops/ryzen/9000-series/amd-ryzen-5-9600x.html"
+    },
+    {
+      "item": "Ryzen 7 9700X",
+      "correction": "Também possui gráficos integrados Radeon; 8c/16t, AM5, DDR5, TDP 65W.",
+      "source": "https://www.amd.com/pt/products/processors/desktops/ryzen/9000-series/amd-ryzen-7-9700x.html"
+    },
+    {
+      "item": "Lightroom Classic 16.0",
+      "correction": "Adobe indica 16GB ou mais de RAM; 8GB de VRAM dedicada ou 16GB de memória compartilhada para aceleração completa de GPU e recursos de IA; 4GB para 4K.",
+      "source": "https://helpx.adobe.com/br/lightroom-classic/desktop/introduction-to-lightroom-classic/system-requirements.html"
+    }
+  ],
+  "decisions": {
+    "priceUpdates": "Nenhum preço de perfil/CSV atualizado: não há validação suficiente de todas as peças, vendedor, estoque e custo completo.",
+    "newProfiles": "Nenhum novo perfil adicionado; 22 preservados.",
+    "buildAndQA": "Não executados testes de navegador 320/390/768/1440, clipboard, importação legado, exportações, impressão ou build nesta execução.",
+    "production": "Não alterar main nem produção."
+  }
+}
